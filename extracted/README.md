@@ -1,8 +1,7 @@
-# CalcPro Open-Source Components
+# Calcuverse Open-Source Components
 
-A small collection of **dependency-free, pure-Kotlin** utilities extracted from the CalcPro
-calculator app. Every component here has zero Android / Compose coupling, so you can copy a
-single `.kt` file straight into any Kotlin project (JVM, Android, or Kotlin Multiplatform).
+A small collection of **dependency-free, pure-Kotlin** utilities extracted from the app.  
+Every component here has zero Android / Compose coupling, so you can copy a single `.kt` file straight into any Kotlin project (JVM, Android, or Kotlin Multiplatform).
 
 Each folder is self-contained and contains:
 
