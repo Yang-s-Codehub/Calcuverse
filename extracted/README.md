@@ -1,7 +1,8 @@
 # Calcuverse Open-Source Components
 
-A small collection of **dependency-free, pure-Kotlin** utilities extracted from the app.  
-Every component here has zero Android / Compose coupling, so you can copy a single `.kt` file straight into any Kotlin project (JVM, Android, or Kotlin Multiplatform).
+A small collection of **dependency-free, pure-Kotlin** utilities extracted from the Calcuverse
+calculator app. Every component here has zero Android / Compose coupling, so you can copy a
+single `.kt` file straight into any Kotlin project (JVM, Android, or Kotlin Multiplatform).
 
 Each folder is self-contained and contains:
 
@@ -11,13 +12,13 @@ Each folder is self-contained and contains:
 
 ## Components
 
-| Component            | Folder                                   | What it does                                                                           |
-|----------------------|------------------------------------------|----------------------------------------------------------------------------------------|
-| **BaseConverter**    | [`BaseConverter/`](BaseConverter/)       | Convert numbers between bases 2–36, including fractional values.                       |
-| **ExpressionParser** | [`ExpressionParser/`](ExpressionParser/) | Tiny recursive-descent arithmetic evaluator (`+ - * / %`, parentheses, unary signs).   |
-| **Formatter**        | [`Formatter/`](Formatter/)               | Locale-aware number/expression formatting (US, German, Indian, no-separator variants). |
-| **ChineseCurrency**  | [`ChineseCurrency/`](ChineseCurrency/)   | Arabic numerals → uppercase Chinese financial amount (壹佰贰拾叁元伍角).               |
-| **RomanNumerals**    | [`RomanNumerals/`](RomanNumerals/)       | `Int` (1–3999) → Roman numeral string.                                                 |
+| Component            | Folder                                  | What it does                                                                           |
+|----------------------|-----------------------------------------|----------------------------------------------------------------------------------------|
+| **BaseConverter**    | [`BaseConverter`](BaseConverter/)       | Convert numbers between bases 2–36, including fractional values.                       |
+| **ExpressionParser** | [`ExpressionParser`](ExpressionParser/) | Tiny recursive-descent arithmetic evaluator (`+ - * / %`, parentheses, unary signs).   |
+| **Formatter**        | [`Formatter`](Formatter/)               | Locale-aware number/expression formatting (US, German, Indian, no-separator variants). |
+| **ChineseCurrency**  | [`ChineseCurrency`](ChineseCurrency/)   | Arabic numerals → uppercase Chinese financial amount (壹佰贰拾叁元伍角).               |
+| **RomanNumerals**    | [`RomanNumerals`](RomanNumerals/)       | `Int` (1–3999) → Roman numeral string.                                                 |
 
 ## Usage
 
