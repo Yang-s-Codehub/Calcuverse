@@ -1,53 +1,67 @@
 # Calcuverse · 数界
 
-**万物皆可算 · 一应俱全的计算器工具**
-
-数界（Calcuverse）是一款以 **Kotlin Multiplatform + Compose Multiplatform** 打造的全能计算器与实用工具应用，覆盖 Android、iOS 和桌面（JVM）三大平台。它把日常最常用的计算器、单位换算、财务与健康工具收进一个清爽、无广告干扰（付费版）的应用里，并配有**悬浮计算器**和**桌面小组件**，随手即可算。
+**万物皆可算 —— 科学计算、实用工具与端侧 AI，一手掌握**
 
 [![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS%20%7C%20Desktop-brightgreen)](#)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Multiplatform-blue)](#)
 [![Compose](https://img.shields.io/badge/Compose-Multiplatform-4285F4)](#)
 [![License](https://img.shields.io/badge/app-Proprietary-lightgrey)](#)
 
----
-
-## ✨ 核心亮点
-
-- **🧮 全能科学计算器** —— 支持三角函数、对数、开方、阶乘、百分比等，实时显示结果并保存计算历史。
-- **🪟 悬浮计算器** —— 可拖动、可调整大小与透明度的悬浮窗口，任意应用之上随算随走（Android）。
-- **📱 桌面小组件** —— 无需打开应用，在桌面直接完成快速计算。
-- **🔢 44 款实用工具 · 7 大分类** —— 从数学、几何到单位换算、财务、健康、日期时间和生活小工具，一站集成。
-- **💱 汇率换算** —— 内置欧洲中央银行参考汇率并按日更新，离线亦可查用。
-- **🎨 自适应与个性化** —— 基于 Material 3 与 Material You 的现代界面，支持深/浅色主题及多种配色。
-- **📴 隐私友好** —— 所有计算内容与历史记录仅保存在本机，不上传服务器。
+Calcuverse（数界）是一款覆盖 Android、iOS 与桌面的全能计算工具。科学计算器、自然语言 AI 助手、44 款实用工具、悬浮计算器与桌面小组件，让每一次计算都更快、更清楚、更顺手。
 
 ---
 
-## 🧰 工具一览（44 款）
+## ✨ 核心功能
 
-| 分类 | 工具 |
-| --- | --- |
-| **代数** | 百分比、平均值、比例、方程求解、分数、最大公约数/最小公倍数、排列组合、因数分解、随机数生成 |
-| **几何** | 平面图形、立体图形 |
-| **单位换算** | 角度、长度、面积、体积、时间、质量、温度、能量、力、功率、压强、速度、加速度、存储、力矩、油耗、进制转换 |
-| **财务** | 汇率换算、单价、税费、利息、贷款、小费 |
-| **健康** | BMI、卡路里消耗、心率 |
-| **日期与时间** | 年龄、日期计算、时区 |
-| **其他** | 罗马数字、中文数字、尺子、指南针 |
+- **🧮 科学计算器**
+  支持三角函数、对数、开方、阶乘、百分比等运算，实时显示结果并自动保存历史。除法结果可同时显示小数与精确分数。
+
+- **💬 像说话一样计算**
+  「240 的 15% 再加上 9 的平方」「200 公里等于多少英里」「化简 2x + 3x」「求 x³ 的导数」——一句话即可得到答案、分步过程或概念解释，并支持上下文连续对话。由端侧 AI 驱动（Android：Gemini Nano；iOS：Apple Foundation Models）。
+  可用条件：Android 需支持 AICore 并已下载本地模型；iOS 需使用支持 Apple Intelligence 的系统版本并开启 Apple 智能。设备不支持时入口自动隐藏。
+
+- **🧰 44 款工具，7 大分类**
+  代数、几何、单位换算、财务、健康、日期时间和生活小工具一站集成，具体可用项因平台硬件能力略有差异。方程工具提供可交互坐标系，支持拖动、缩放与清晰的函数曲线；指南针内置水平仪，结合运动传感器与水波动画，测量状态一目了然。
+
+- **🪟 悬浮计算器**
+  可拖动、可调整大小与透明度的悬浮窗口，悬浮于任意应用之上，无需切换应用即可随时计算。Android 需授予悬浮窗权限；桌面端为可置顶独立窗口。（Android / 桌面）
+
+- **🧩 桌面小组件**
+  无需打开应用，在桌面直接完成快速计算，支持深浅色与透明度设置。（Android）
+
+- **💱 离线汇率换算**
+  支持 166 种币种，采用每日更新的参考汇率；联网时自动刷新，断网后使用缓存继续查看。
+
+- **🎨 自适应与个性化**
+  基于 M3E 的现代界面，支持浅色、深色与 AMOLED 纯黑主题，内置 11 套配色并支持系统动态取色。统一的数学字体排版、带滚动条的历史记录，搭配毛玻璃搜索栏与顶栏、淡入淡出转场和触感反馈，操作更自然；支持多语言界面。
+
+---
+
+## 📦 包含的工具（共 44 款）
+
+| 分类           | 工具                                                                                                     |
+|----------------|----------------------------------------------------------------------------------------------------------|
+| **代数**       | 百分比、平均值、比例、方程求解、分数、最大公约数/最小公倍数、排列组合、因数分解、随机数生成              |
+| **几何**       | 平面图形、立体图形                                                                                       |
+| **单位换算**   | 角度、长度、面积、体积、时间、质量、温度、能量、力、功率、压强、速度、加速度、存储、力矩、油耗、进制转换 |
+| **财务**       | 汇率换算、单价、税费、利息、贷款、小费                                                                   |
+| **健康**       | BMI、卡路里消耗、心率                                                                                    |
+| **日期与时间** | 年龄、日期计算、时区                                                                                     |
+| **其他**       | 罗马数字、中文数字、尺子、指南针                                                                         |
 
 ---
 
 ## 📸 截图
 
 <p align="center">
-<img src="/screenshots/01_calculator.zh-CN.png" alt="calculator" width="200">
-<img src="/screenshots/02_command_line.zh-CN.png" alt="command" width="200">
-<img src="/screenshots/03_toolbox.zh-CN.png" alt="toolbox" width="200">
-<img src="/screenshots/04_geometry.zh-CN.png" alt="geometry" width="200">
-<img src="/screenshots/05_units.zh-CN.png" alt="units" width="200">
-<img src="/screenshots/06_finance.zh-CN.png" alt="finance" width="200">
-<img src="/screenshots/07_history.zh-CN.png" alt="history" width="200">
-<img src="/screenshots/08_settings.zh-CN.png" alt="settings" width="200">
+<img src="/screenshots/01_calculator.zh-CN.png" alt="计算器" width="200">
+<img src="/screenshots/02_calculator_style.zh-CN.png" alt="计算器样式" width="200">
+<img src="/screenshots/03_toolbox.zh-CN.png" alt="工具箱" width="200">
+<img src="/screenshots/04_geometry.zh-CN.png" alt="几何" width="200">
+<img src="/screenshots/05_currency.zh-CN.png" alt="汇率" width="200">
+<img src="/screenshots/06_command.zh-CN.png" alt="自然语言计算" width="200">
+<img src="/screenshots/07_widget.zh-CN.png" alt="小组件" width="200">
+<img src="/screenshots/08_settings.zh-CN.png" alt="设置" width="200">
 </p>
 
 ---
@@ -57,8 +71,6 @@
 - **Android**：[Google Play](https://play.google.com/store/apps/details?id=com.yangdai.calcpro)
 - **iOS**：App Store
 - **桌面（Windows / macOS / Linux）**：即将发布
-
-> 免费使用即可体验全部基础功能；升级高级版可移除广告并解锁全部高级特性。
 
 ---
 
