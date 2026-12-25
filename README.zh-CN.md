@@ -68,9 +68,12 @@ Calcuverse（数界）是一款覆盖 Android、iOS 与桌面的全能计算工�
 
 ## 📥 下载
 
-- **Android**：[Google Play](https://play.google.com/store/apps/details?id=com.yangdai.calcpro)
-- **iOS**：App Store
-- **桌面（Windows / macOS / Linux）**：即将发布
+| 平台 | 获取方式 |
+| --- | --- |
+| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.yangdai.calcpro) |
+| **iOS** | App Store |
+| **Windows** | [微软商店](https://apps.microsoft.com/detail/9pn9dgk11fd7) |
+| **macOS / Linux** | [GitHub Releases](https://github.com/Yang-s-Codehub/Calcuverse/releases) |
 
 ---
 

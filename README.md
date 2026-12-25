@@ -68,9 +68,12 @@ Calcuverse is an all-in-one calculation toolkit for Android, iOS and Desktop. A 
 
 ## 📥 Download
 
-- **Android**: [Google Play](https://play.google.com/store/apps/details?id=com.yangdai.calcpro)
-- **iOS**: App Store
-- **Desktop (Windows / macOS / Linux)**: coming soon
+| Platform | Get it from |
+| --- | --- |
+| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.yangdai.calcpro) |
+| **iOS** | App Store |
+| **Windows** | [Microsoft Store](https://apps.microsoft.com/detail/9pn9dgk11fd7) |
+| **macOS / Linux** | [GitHub Releases](https://github.com/Yang-s-Codehub/Calcuverse/releases) |
 
 ---
 
